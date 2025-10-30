@@ -1,0 +1,38 @@
+/* src/styles/Header.css */
+.header-procon {
+  width: 100%;
+  background-color: #0f1e31; /* Sua cor principal */
+  color: #f2f2f2;
+  padding: 20px 0;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  margin-bottom: 40px;
+}
+
+.header-content {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-procon h1 {
+  margin: 0;
+  font-size: 1.8rem;
+  color: #ffffff; /* Título do header precisa ser branco */
+}
+
+.header-procon nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  margin-left: 20px;
+  padding: 5px 10px;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+}
+
+.header-procon nav a:hover {
+  background-color: #172e4a;
+}
